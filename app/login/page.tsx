@@ -38,7 +38,7 @@ export default function LoginPage() {
       if (data.status === "success" && data.token) {
         setToken(data.token)
         localStorage.setItem("jasur-savdo-token", data.token)
-        router.push("/ioans")
+        router.push("/loans")
       } else {
         setError("Email yoki parol noto‘g‘ri")
       }
