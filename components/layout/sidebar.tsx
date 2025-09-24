@@ -9,11 +9,11 @@ import { Store, Home, Users, Building2, UserCheck, List, LogOut, Menu, X, Sun, M
 import { useTheme } from "next-themes"
 
 const navigation = [
-  { name: "Bosh sahifa", href: "/dashboard", icon: Home },
+
   { name: "Qarzlar", href: "/loans", icon: Users },
   { name: "Firmalar", href: "/companies", icon: Building2 },
   { name: "Ishchilar", href: "/employees", icon: UserCheck },
-  { name: "Ro'yxatlar", href: "/lists", icon: List },
+ 
 ]
 
 export function Sidebar() {
