@@ -101,10 +101,10 @@ export function Sidebar() {
 
           {/* Footer */}
           <div className="px-4 py-4 border-t border-border space-y-2">
-            <div className="text-xs text-muted-foreground text-center">
+            {/* <div className="text-xs text-muted-foreground text-center">
               <p>📞 +998 95 959 38 89</p>
               <p>📱 Instagram: @jasur_savdo</p>
-            </div>
+            </div> */}
             <Button
               onClick={handleLogout}
               variant="ghost"
