@@ -45,10 +45,8 @@ export default function InvoicesPage() {
   const params = useParams()
   const companyId = params.id as string
   const { token } = useAuth()
-  const AUTH_TOKEN = { token }
-  const headers = {
-  
-  }
+  const AUTH_TOKEN ="28|sJycJVoMsp3Mt3XyLbpg2rcyaqSsM7XH0Dpo4RUMc5ccdbb6"
+
 
   const [invoices, setInvoices] = useState<Invoice[]>([])
   const [isDialogOpen, setIsDialogOpen] = useState(false)
